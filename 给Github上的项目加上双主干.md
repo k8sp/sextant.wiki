@@ -59,7 +59,7 @@
 
 这一步需要在Github的repo页面里做：选择 Settings，选择 Branches，然后设置默认 branch。细节如下图：
    
-   <img width=500 src="给Github上的项目加上双主干/change-default-branch.png" />
+   <img width=500 src="./double-trunks/change-default-branch.png" />
    
 注意，Github还允许我们把 develop 和 master 都设置成“被保护”模式 —— 不能直接写 git push 到这两个 branches，所有修改都需要经过PR。不过此时，我们还不需要保护这两个branches，因为接下来我们要手工强制修改 master branch。
    
@@ -68,7 +68,7 @@
 
 这一步也需要在Github页面里操作：选择每一个PR，在标题右边点击“Edit”按钮，然后就可以修改目标分支。
    
-   <img width=500 src="给Github上的项目加上双主干/change-target-branch.png" />
+   <img width=500 src="./double-trunks/change-target-branch.png" />
 
 ### 创建只包含 release commits 的 master 分支
 
@@ -110,7 +110,7 @@
 
    为此，我们需要知道Github repo里最早的那个commit的SHA ID。我们可以访问每个repo的“Network”。比如 Sextant 的 Network 在：https://github.com/k8sp/sextant/network 。我们可以在浏览器里按 Shift 加左箭头键，把图拉倒项目一开始的时间。比如下图：
    
-   <img width=500 src="给Github上的项目加上双主干/initial-commit.png" />
+   <img width=500 src="./double-trunks/initial-commit.png" />
    
    在图中点击这个最老的 commit，我们可以在转跳页面里找到其SHA ID。在我的例子里，是 `8d0f4ca5fe7cf73354574e95f3253fd9800bf141`。这样我们就可以创建 master branch，指向这个 commit 了：
    
@@ -197,7 +197,7 @@ git push origin v0.1
 
 这一步完成之后，我们应该看到 Github 已经为我们创建了若干 Releases 了：
 
-<img width=500 src="给Github上的项目加上双主干/releases.png" />
+<img width=500 src="./double-trunks/releases.png" />
 
 
 ## 写在最后
