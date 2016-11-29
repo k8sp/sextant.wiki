@@ -1,5 +1,7 @@
 ## nvidia-docker
-* 为什么需要 nvidia-docker：docker 使用的出发点是平台无关，而使用 GPU 又是平台相关，为了解决这个问题，一种做法是在每个任务 images 里包含 nvidia drivers，但是这必须要求镜像中的 nvidia 驱动版本和主机上的版本一致，为了解决这一冲突，提出 nvidia-docker，nvidia-docker 是对 docker 命令的封装，除了 run 和 create 对 docker 命令做了修改外，其他子命令和原始 docker 命令没差别。
+* 为什么需要 nvidia-docker：
+
+  docker 使用的出发点是平台无关，而使用 GPU 又是平台相关，为了解决这个问题，一种做法是在每个任务 images 里包含 nvidia drivers，但是这必须要求镜像中的 nvidia 驱动版本和主机上的版本一致，为了解决这一冲突，提出 nvidia-docker，nvidia-docker 是对 docker 命令的封装，除了 run 和 create 对 docker 命令做了修改外，其他子命令和原始 docker 命令没差别。
 * nvidia-docker 使用需要先在主机上安装对应的 Nvidia drivers, 换句话说， nvidia-docker = docker + --volume drivers + --device /dev/nvidia*，nvidia-docker 通过 plugin 实现对主机上 nvidia drivers 的加载和 GPU 硬件设备的管理。
 
 
