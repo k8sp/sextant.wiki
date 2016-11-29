@@ -1,6 +1,17 @@
-## Nvidia-docker
+## nvidia-docker
 
 ## nvidia/cuda image
+* 从 [Dockerfile](https://github.com/NVIDIA/nvidia-docker/blob/master/ubuntu-14.04/cuda/8.0/runtime/Dockerfile) 看，cuda 镜像提供 cuda 相关的动态库和二进制命令文件，比如 `nvidia-smi`
+* 运行 cuda image 镜像只需要 Nvidia driver 和相应的 GPU 硬件
+* cuda 镜像包含四个 tag:
+
+| tag | description |
+|---|---|
+| runtime | 提供简单的 CUDA 运行环境 |
+| devel | 提供开发环境，包括工具链，调试工具等 |
+| cuDNN + runtime | 额外提供 cuDNN |
+| cuDNN + devel | 额外提供 cuDNN |
+
 
 ## CUDA 与 Nvidia driver
 * CUDA 的版本和 Nvidia driver 有一定的依赖关系，如表所示：
