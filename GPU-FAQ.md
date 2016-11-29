@@ -1,7 +1,7 @@
 ## nvidia-docker
 * 为什么需要 nvidia-docker
 * nvidia-docker 是对 docker 命令的封装，除了 run 和 create 对 docker 命令做了修改外，其他子命令和原始 docker 命令没差别。
-* nvidia-docker
+* nvidia-docker 使用需要先在主机上安装对应的 Nvidia drivers,
 
 ## nvidia/cuda image
 * 从 [Dockerfile](https://github.com/NVIDIA/nvidia-docker/blob/master/ubuntu-14.04/cuda/8.0/runtime/Dockerfile) 看，cuda 镜像提供 cuda 相关的动态库和二进制命令文件，比如 `nvidia-smi`
