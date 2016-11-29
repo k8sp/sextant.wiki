@@ -1,5 +1,3 @@
-# GPU FAQ
-
 ## Nvidia-docker
 
 ## nvidia/cuda image
